@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Données locales et secrets
+.env
+.env.*
+*.env
+
+# Fichiers générés
+tasks.json
+*.log
+
+# Build
+dist/
+build/
+
+# Système / éditeur
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
